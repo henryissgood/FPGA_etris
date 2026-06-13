@@ -1,0 +1,16 @@
+# Vivado 產生的垃圾檔與暫存檔，絕對不上傳
+*.jou
+*.log
+*.pb
+*.wdb
+*.dir/
+.Xil/
+*.str
+*.zip
+
+# 忽略龐大的合成與模擬資料夾
+*.runs/
+*.sim/
+*.cache/
+*.hw/
+*.ip_user_files/
